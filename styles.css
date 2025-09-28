@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.header{
+    height: fit-content;
+    width: 100%;
+    padding: 10px 0;
+    background-color: teal;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+}
+
+.header h1{
+    color: white;
+    text-align: center;
+    font-weight: 800;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.header p{
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.about {
+    height: fit-content;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px 0;
+    background-color: lightgrey;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+}
+
+.about h1{
+    color: black;
+    text-align: center;
+    
+    text-transform: uppercase;
+}
+.about p{
+    color: black;
+    text-align: center;
+    font-weight: 500;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.education {
+    height: fit-content;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+    background-color:aquamarine;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+    margin-top: 20px;
+}
+
+.education p{
+    color: black;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+.skills {
+    height: fit-content;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+    background-color: orange;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+    margin-top: 20px;
+}
+
+.skills p{
+    color: black;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+    background-color: violet;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.projects a{
+    color: black;
+    text-align: center;
+    width: 15%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.contact {
+    height: fit-content;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+    background-color: lightcoral;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.contact p{
+    color: black;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5px;
+
+}
+
+footer{
+    height: fit-content;
+    color: white;
+    width: 100%;
+    padding: 10px 0;
+    background-color: teal;
+    align-items: center;
+    justify-items: center;
+    padding-top: 10px;
+}
